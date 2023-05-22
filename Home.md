@@ -1,2 +1,2 @@
 # Welcome to the RMS wiki!
-- [ArchUnitによるアーキテクチャ定義](https://github.com/extact-io/rms/wiki/ArchUnit%E3%81%AB%E3%82%88%E3%82%8B%E3%82%A2%E3%83%BC%E3%82%AD%E3%83%86%E3%82%AF%E3%83%81%E3%83%A3%E5%AE%9A%E7%BE%A9)
+- [ArchUnitによるアーキテクチャ定義](https://github.com/extact-io/msa-rms/wiki/ArchUnit%E3%81%AB%E3%82%88%E3%82%8B%E3%82%A2%E3%83%BC%E3%82%AD%E3%83%86%E3%82%AF%E3%83%81%E3%83%A3%E5%AE%9A%E7%BE%A9)
